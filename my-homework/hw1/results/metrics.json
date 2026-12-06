@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": 260.2,
+  "load_s": null,
+  "latency_s": [
+    5.0801,
+    1.6351,
+    1.5602,
+    1.3676,
+    1.5332,
+    1.3483,
+    1.3028,
+    1.4339,
+    1.8477,
+    1.4681
+  ],
+  "billable_s": 370.0,
+  "billing_basis": "laptop clock: Start click to Stop click",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "served_model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompts": {
+      "courtyard": "A fictional Ghanaian Ashanti chief dressed in Kente and gold ornaments. Sits in the royal Manhyia palace courtyard under a starry night sky, holding a ceremonial staff, surrounded by attendants and linguists. Traditional African Ashanti tribe festive style, soft painterly texture, no text",
+      "libation": "A fictional Ghanaian Ashanti chief dressed in Kente and gold ornaments. Pours libation from a golden cup among his people. Traditional African Ashanti tribe festive style, soft painterly texture, no text",
+      "dance": "A fictional Ghanaian Ashanti chief dressed in Kente and gold ornaments. Dances Adowa at a Akwasidae festival with other dancers in colorful Kente cloth and ornaments, under festive lights. Traditional African Ashanti tribe festive style, soft painterly texture, no text",
+      "palanquin": "A fictional Ghanaian Ashanti chief dressed in Kente and gold ornaments. Is carried high in a palanquin through a festival procession, shaded by a large colorful state umbrella, with crowds cheering on both sides. Traditional African Ashanti tribe festive style, soft painterly texture, no text",
+      "durbar": "A fictional Ghanaian Ashanti chief dressed in Kente and gold ornaments. Sits in state at a grand durbar while other chiefs in Kente greet him beneath tall fringed umbrellas. Traditional African Ashanti tribe festive style, soft painterly texture, no text",
+      "drummers": "A fictional Ghanaian Ashanti chief dressed in Kente and gold ornaments. Watches Fontomfrom drummers beat large carved drums in front of the palace. Traditional African Ashanti tribe festive style, soft painterly texture, no text",
+      "weavers": "A fictional Ghanaian Ashanti chief dressed in Kente and gold ornaments. Visits Kente weavers at their wooden looms and admires a newly woven cloth in gold, green and red. Traditional African Ashanti tribe festive style, soft painterly texture, no text",
+      "linguist": "A fictional Ghanaian Ashanti chief dressed in Kente and gold ornaments. Stands beside his linguist, who holds a gold-topped staff and speaks to the gathered elders. Traditional African Ashanti tribe festive style, soft painterly texture, no text",
+      "market": "A fictional Ghanaian Ashanti chief dressed in Kente and gold ornaments. Greets cheering people in a market street decorated with flags and Kente banners on festival day. Traditional African Ashanti tribe festive style, soft painterly texture, no text",
+      "sunset": "A fictional Ghanaian Ashanti chief dressed in Kente and gold ornaments. Looks out from the palace balcony at sunset over the town as the festival celebrations continue below. Traditional African Ashanti tribe festive style, soft painterly texture, no text"
+    },
+    "seed": 7,
+    "size": "1024x1024",
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "negative_prompt": ""
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "H200"
+  },
+  "assets": [
+    {
+      "file": "01-courtyard.png",
+      "bytes": 1896338,
+      "sha256": "a7686d6cfd0b89e19346b52c5b7b8528797016d9d2b630358712e25e643094a5"
+    },
+    {
+      "file": "02-libation.png",
+      "bytes": 1903384,
+      "sha256": "8519ddc4478b0d0529dcf12a0d8aa7001b7cfaf75cce110302930a88252b52e7"
+    },
+    {
+      "file": "03-dance.png",
+      "bytes": 1675883,
+      "sha256": "782eaeb86bdba72217e96f2dcc4cf23151933ff95220f0d1801c5e2fdf51cfd6"
+    },
+    {
+      "file": "04-palanquin.png",
+      "bytes": 1902581,
+      "sha256": "ed80db169bf4fcabff0964b7c0ada4770896a508bf25fa455290df8b8fa02901"
+    },
+    {
+      "file": "05-durbar.png",
+      "bytes": 1915331,
+      "sha256": "b68843b60431b1e9f2b760bd30ded6922b0a827f823da455867258e0d0513e44"
+    },
+    {
+      "file": "06-drummers.png",
+      "bytes": 1770338,
+      "sha256": "5c5a29365b8c2922803d36c2fcc17d0d0e18acc4eb3dd12b642e5823f02ba0f5"
+    },
+    {
+      "file": "07-weavers.png",
+      "bytes": 1773872,
+      "sha256": "acbb935c482407373498a1dd18a17f3cac2baa427c72b240f783547b2a79834a"
+    },
+    {
+      "file": "08-linguist.png",
+      "bytes": 1871157,
+      "sha256": "31cce822ee19557367785a8dde26cdef05582425b527709ae5cee9720f758a1c"
+    },
+    {
+      "file": "09-market.png",
+      "bytes": 1868562,
+      "sha256": "469c1578eebb1a2a4148bef3bbc2ab592c8aaa89f9ba17e894c34225ac24ae48"
+    },
+    {
+      "file": "10-sunset.png",
+      "bytes": 1547377,
+      "sha256": "10a349131cf825e2a61cbbbe6bbf0c4c173127a4311d43679681ddd0a4a83e43"
+    }
+  ],
+  "status": "completed",
+  "ready_wait_basis": "Start click to the first /v1/models answer, laptop clock: startup and load together",
+  "cold_start": true,
+  "price": {
+    "usd_per_hour": 0.79,
+    "note": "Preemptible H200 spot price, us-central1, 0.79 USD/h from 2026-12-06 02:01 UTC (spot-price API)",
+    "api_usd_per_asset": null,
+    "api_note": ""
+  },
+  "cost": {
+    "marginal_compute_usd": 0.00032930930555555554,
+    "fixed_run_usd": 0.05710764372613695,
+    "projected_compute_usd_per_asset": {
+      "1": 0.0574369530316925,
+      "10": 0.006040073678169251,
+      "100": 0.000900385742816925,
+      "1000": 0.00038641694928169247
+    },
+    "breakeven_assets": null
+  }
+}
